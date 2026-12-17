@@ -1,0 +1,6 @@
+# Validity-focused YAML policy: the relaxed profile catches real
+# problems (syntax errors, duplicate keys) without imposing style.
+extends: relaxed
+
+rules:
+  line-length: disable
