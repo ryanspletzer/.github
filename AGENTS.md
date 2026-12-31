@@ -33,7 +33,7 @@ for any public repository in the account that lacks its own.
 Run these before pushing; CI runs the same commands.
 
 ```bash
-npx --yes markdownlint-cli2@0.24.2 "**/*.md" "#node_modules"
+npx --yes markdownlint-cli2@0.25.0 "**/*.md" "#node_modules"
 uvx --exclude-newer "3 days" yamllint .
 uvx --exclude-newer "3 days" zizmor@1.33.1 .github/
 uvx --exclude-newer "3 days" typos@1.53.0
